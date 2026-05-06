@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 37, 99, 235;
+    --primary-foreground: 255, 255, 255;
+    --secondary: 243, 244, 246;
+    --secondary-foreground: 31, 41, 55;
+    --background: 255, 255, 255;
+    --foreground: 17, 24, 39;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    @apply bg-slate-50 text-slate-900 antialiased;
+    min-height: 100vh;
+  }
+  
+  #root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+  
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-xl font-bold text-white bg-blue-600 hover:bg-blue-700 transition-all duration-300 transform hover:-translate-y-0.5 shadow-lg shadow-blue-200 active:scale-95;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border border-slate-200 rounded-xl focus:ring-4 focus:ring-blue-500/10 focus:border-blue-500 outline-none transition-all duration-200;
+  }
+}
